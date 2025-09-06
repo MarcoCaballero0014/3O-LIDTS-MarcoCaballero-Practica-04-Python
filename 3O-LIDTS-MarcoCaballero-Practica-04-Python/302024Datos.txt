@@ -1,0 +1,7 @@
+Nombres: Marco
+Apellidos: Caballero 
+Edad: 19 anos
+Estatura: 1.68
+Telefonos: 9616038427
+Genero: Hombre
+
